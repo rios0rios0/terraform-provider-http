@@ -23,6 +23,13 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [3.8.5] - 2026-12-02
+
+### Changed
+
+- changed the Go module `github.com/ohler55/ojg` from `v1.28.9` to `v1.28.10`
+- changed the Go modules `github.com/hashicorp/hc-install` from `v0.10.0` to `v0.10.1` and `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261123191846-1e707ab9fbc2` to `v0.0.0-20261130183617-828f6ef09496`
+
 ## [3.8.4] - 2026-11-25
 
 ### Changed
