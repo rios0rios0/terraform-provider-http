@@ -1,6 +1,6 @@
 # Terraform Provider for HTTP Requests
 
-Always reference these instructions first and fall back to search or bash commands only when you encounter unexpected information that does not match the info here.
+Start from these notes, but where they disagree with the code or the `Makefile`, the code is current.
 
 ## Working Effectively
 
@@ -21,8 +21,7 @@ Always reference these instructions first and fall back to search or bash comman
 ### Linting and Code Quality
 - `go fmt ./...` -- formats Go code
 - `go vet ./...` -- runs Go static analysis
-- Alternative: Install `golangci-lint`: `curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b /tmp v1.62.2`
-- Alternative: `/tmp/golangci-lint run ./...` -- runs comprehensive linting. Takes ~1 minute. NEVER CANCEL. Set timeout to 120+ seconds.
+- Run golangci-lint only through `make lint` / `make lint-fix`: the pipelines script installs its pinned version and loads the shared config. Never invoke the binary directly.
 
 ### Manual Provider Testing
 - Always run `make install` before testing provider changes
