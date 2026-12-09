@@ -23,6 +23,18 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [3.8.6] - 2026-12-09
+
+### Changed
+
+- changed the Go module `golang.org/x/crypto` from `v0.59.0` to `v0.60.0`
+- changed the Go module `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261130183617-828f6ef09496` to `v0.0.0-20261202194610-22e8acf14972`
+- updated the shared ignore rules of `rios0rios0/pipelines` in `.gitignore`
+
+### Removed
+
+- removed the direct `golangci-lint` download and invocation from `.github/copilot-instructions.md` in favour of `make lint`, and stopped telling Copilot to prefer its notes over the code
+
 ## [3.8.5] - 2026-12-02
 
 ### Changed

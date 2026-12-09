@@ -1,3 +1,0 @@
-kind: 'Changed'
-body: 'removed the direct `golangci-lint` download and invocation from `.github/copilot-instructions.md` in favour of `make lint`, and stopped telling Copilot to prefer its notes over the code'
-time: '2026-12-07T09:50:18.854061516Z'
