@@ -1,3 +1,3 @@
 kind: 'Changed'
-body: 'changed the Go modules `golang.org/x/tools` from `v0.53.0` to `v0.54.0`, `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261202194610-22e8acf14972` to `v0.0.0-20261208174415-ec42e8b014cb` and `google.golang.org/grpc` from `v1.85.0` to `v1.85.1`'
+body: 'changed the Go modules `golang.org/x/tools` from `v0.53.0` to `v0.54.0`, `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261202194610-22e8acf14972` to `v0.0.0-20261208174415-ec42e8b014cb` and `google.golang.org/grpc` from `v1.85.0` to `v1.86.0`'
 time: '2026-12-10T09:12:12.042884837Z'
