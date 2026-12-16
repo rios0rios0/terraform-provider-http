@@ -23,6 +23,14 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [3.8.7] - 2026-12-16
+
+### Changed
+
+- changed the Go modules `golang.org/x/crypto` from `v0.60.0` to `v0.61.0`, `golang.org/x/mod` from `v0.43.0` to `v0.44.0`, `golang.org/x/net` from `v0.63.0` to `v0.65.0`, `golang.org/x/sys` from `v0.50.0` to `v0.51.0` and `golang.org/x/text` from `v0.44.0` to `v0.45.0`
+- changed the Go modules `golang.org/x/tools` from `v0.53.0` to `v0.54.0`, `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261202194610-22e8acf14972` to `v0.0.0-20261214173527-5f09e1c32006` and `google.golang.org/grpc` from `v1.85.0` to `v1.86.0`
+- changed the Go version from `1.27.4` to `1.27.5`
+
 ## [3.8.6] - 2026-12-09
 
 ### Changed
