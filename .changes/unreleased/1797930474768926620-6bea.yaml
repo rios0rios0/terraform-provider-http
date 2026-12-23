@@ -1,3 +1,0 @@
-kind: 'Changed'
-body: 'changed the Go module `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261214173527-5f09e1c32006` to `v0.0.0-20261221170044-6871568f69e5`'
-time: '2026-12-22T09:07:54.76892662Z'

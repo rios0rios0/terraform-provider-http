@@ -23,6 +23,19 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [3.9.0] - 2026-12-23
+
+### Added
+
+- added `.github/CODEOWNERS` naming `@rios0rios0` the code owner of every path, so the code-owner review the default branch requires needs the owner's approval
+- added the `id-token: write` and `attestations: write` grants to the CI/CD workflow, so the shared Go binary pipeline attests the build provenance of each release's archives with GitHub artifact attestations, verifiable with `gh attestation verify <archive> --repo rios0rios0/terraform-provider-http --signer-workflow rios0rios0/pipelines/.github/workflows/go-binary.yaml`
+
+### Changed
+
+- changed the Go module `github.com/hashicorp/hcl/v2` from `v2.25.0` to `v2.26.0`
+- changed the Go module `google.golang.org/genproto/googleapis/rpc` from `v0.0.0-20261214173527-5f09e1c32006` to `v0.0.0-20261221170044-6871568f69e5`
+- changed the Go modules `github.com/zclconf/go-cty` from `v1.20.0` to `v1.20.1` and `golang.org/x/crypto` from `v0.61.0` to `v0.62.0`
+
 ## [3.8.7] - 2026-12-16
 
 ### Changed
