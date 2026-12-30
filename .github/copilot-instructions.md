@@ -25,7 +25,7 @@ Start from these notes, but where they disagree with the code or the `Makefile`,
 
 ### Manual Provider Testing
 - Always run `make install` before testing provider changes
-- Create test Terraform configuration in `/tmp/tf-test/main.tf`. The version must match the `VERSION` used by `make install` (auto-detected from the latest git tag; `git describe --tags --abbrev=0` prints it):
+- Create test Terraform configuration in `/tmp/tf-test/main.tf`. The version must match the `VERSION` used by `make install`: the latest git tag (`git describe --tags --abbrev=0`) with its leading `v` stripped, e.g. tag `v3.9.0` → `3.9.0`, or `dev` when there is no tag:
 ```hcl
 terraform {
   required_providers {
@@ -63,7 +63,7 @@ resource "http_request" "test_request" {
 4. **Provider Installation**: Local provider must install to `~/.terraform.d/plugins/hashicorp-local.com/rios0rios0/http/$(VERSION)/linux_amd64/`
 5. **Terraform Integration**: `terraform init` and `terraform plan` must work with local provider
 6. **Documentation**: `make docs` must generate clean documentation in `docs/` directory
-7. **Changelog fragment**: **ALWAYS write a fragment** with `chlog new --kind <Kind> --body '...'` and commit it from `.changes/unreleased/` -- `CHANGELOG.md` is generated from the fragments and is never edited by hand
+7. **Changelog fragment**: write a fragment with `chlog new --kind <Kind> --body '...'` and commit it from `.changes/unreleased/` -- `CHANGELOG.md` is generated from the fragments and is never edited by hand
 
 ### Code Quality Checks
 - Run `make lint` and `make lint-fix` to check and fix linting issues
@@ -125,7 +125,7 @@ resource "http_request" "test_request" {
 
 ### Provider Installation Issues
 - Local provider isn't found: Ensure `make install` completed successfully
-- Version mismatches: Run `git describe --tags --abbrev=0` to see the VERSION that `make install` will use, and match it in test configurations
+- Version mismatches: `make install` uses the tag printed by `git describe --tags --abbrev=0` without its leading `v` (`v3.9.0` → `3.9.0`); use that value in test configurations
 
 ## External Dependencies
 - Uses external CI pipeline: `rios0rios0/pipelines/.github/workflows/go-binary.yaml@main` (in `.github/workflows/default.yaml`)

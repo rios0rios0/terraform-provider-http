@@ -48,7 +48,8 @@ make install
 ```
 
 Then reference the local provider in your `main.tf`, with `version` set to the `VERSION` that
-`make install` used (`git describe --tags --abbrev=0` prints it):
+`make install` used: the tag `git describe --tags --abbrev=0` prints, without its leading `v`
+(`v3.9.0` → `3.9.0`):
 
 ```hcl
 terraform {
